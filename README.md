@@ -1,6 +1,6 @@
 # AI YouTube Shorts Generator 2
 
-Transcribe a long YouTube video, rank highlights with AI and crop selected moments into vertical clips.
+Transcribe a long YouTube video, rank highlights with AI and crop selected moments into vertical clips. Choose clip lengths and toggle subtitles. Windows can load NVIDIA libraries for GPU transcription.
 
 ## Getting started
 
